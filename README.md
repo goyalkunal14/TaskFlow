@@ -60,31 +60,31 @@ In local Docker development, Nginx serves the frontend and proxies API requests 
 
 ### Workspace dashboard
 
-![Workspace dashboard](docs/screenshots/03-dashboard.webp)
+![Workspace dashboard](https://github.com/goyalkunal14/TaskFlow/blob/e6cc4589907f929b33491ad4068a4df5bbc43ec6/Project%20Image%20Screen-shots/03-dashboard.webp)
 
 ### Create project
 
-![Create project](docs/screenshots/04-create-project.webp)
+![Create project](https://github.com/goyalkunal14/TaskFlow/blob/e6cc4589907f929b33491ad4068a4df5bbc43ec6/Project%20Image%20Screen-shots/04-create-project.webp)
 
 ### Project membership
 
-![Project membership](docs/screenshots/05-members.webp)
+![Project membership](https://github.com/goyalkunal14/TaskFlow/blob/e6cc4589907f929b33491ad4068a4df5bbc43ec6/Project%20Image%20Screen-shots/05-members.webp)
 
 ### All projects
 
-![All projects](docs/screenshots/06-projects.webp)
+![All projects](https://github.com/goyalkunal14/TaskFlow/blob/e6cc4589907f929b33491ad4068a4df5bbc43ec6/Project%20Image%20Screen-shots/06-projects.webp)
 
 ### Create task
 
-![Create task](docs/screenshots/07-create-task.webp)
+![Create task](https://github.com/goyalkunal14/TaskFlow/blob/e6cc4589907f929b33491ad4068a4df5bbc43ec6/Project%20Image%20Screen-shots/07-create-task.webp)
 
 ### Kanban task board
 
-![Kanban task board](docs/screenshots/08-kanban.webp)
+![Kanban task board](https://github.com/goyalkunal14/TaskFlow/blob/e6cc4589907f929b33491ad4068a4df5bbc43ec6/Project%20Image%20Screen-shots/08-kanban.webp)
 
 ### Edit project
 
-![Edit project](docs/screenshots/09-edit-project.webp)
+![Edit project](https://github.com/goyalkunal14/TaskFlow/blob/e6cc4589907f929b33491ad4068a4df5bbc43ec6/Project%20Image%20Screen-shots/09-edit-project.webp)
 
 ## Authorization (PBAC)
 
