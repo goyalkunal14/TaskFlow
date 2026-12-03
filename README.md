@@ -52,7 +52,7 @@ In local Docker development, Nginx serves the frontend and proxies API requests 
 
 ### Sign in
 
-![Sign in](docs/screenshots/01-login.webp)
+![Sign in](https://github.com/goyalkunal14/TaskFlow/blob/776ea155b601e5c68b5afb2c30d322c15cb586cc/Project%20Image%20Screen-shots/01-login.webp)
 
 ### Account registration
 
