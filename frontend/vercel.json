@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://taskflow-api-rb26.onrender.com/:path*"
+      "destination": "https://taskflow-api-rb26.onrender.com/api/:path*"
     },
     {
       "source": "/(.*)",
